@@ -1,7 +1,13 @@
 [build-system]
 requires=["setuptools>=61"]
 build-backend="setuptools.build_meta"
+
 [project]
 name="movie-booking-system"
 version="1.0.0"
-description="Assignment starter repository"
+description = "Movie ticket booking system for CSCN73010 Assignment 4"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]

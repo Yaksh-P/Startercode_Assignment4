@@ -12,3 +12,9 @@ class BookingDriver:
     def book_tickets(self,count):
         self.result=self.system.book_ticket(self.customer,self.movie,count)
         return self.result
+    def booking_succeeded(self):
+        return self.result["success"]
+    def booking_message(self):
+        return self.result["message"]
+    def remaining_seats(self):
+        return self.movie.available_seats
