@@ -24,4 +24,6 @@ jobs:
           python -m pip install pytest
 
       - name: Run tests
-        run: pytest -q
+        env:
+          PYTHONPATH: .:src
+        run: python -m pytest -q
